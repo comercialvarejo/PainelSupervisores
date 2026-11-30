@@ -75,7 +75,7 @@ body[data-view="panel"] .intro{display:none}
 /* Tela inicial */
 .home{margin-top:-64px;padding:0 20px 48px;flex:1}
 body[data-view="panel"] .home{display:none}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .card{
   display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);
   border-radius:18px;padding:22px 20px 20px;box-shadow:var(--shadow);
@@ -139,7 +139,6 @@ body[data-view="panel"] .frames{display:block}
     <nav class="tabs" aria-label="Painéis">
       <a class="tab" href="#inicio" data-key="inicio">🏠 Início</a>
       <a class="tab" href="#meta" data-key="meta">🎯 Meta x Realizado</a>
-      <a class="tab" href="#sku" data-key="sku">📦 Cobertura de SKUs</a>
       <a class="tab" href="#precos" data-key="precos">💲 Inteligência de Preços</a>
       <a class="tab" href="#propostas" data-key="propostas">📝 Indicadores Propostas</a>
     </nav>
@@ -167,18 +166,6 @@ body[data-view="panel"] .frames{display:block}
           <li>Monta a mensagem de acompanhamento para o WhatsApp</li>
         </ul>
         <a class="open" href="#meta">Abrir Meta x Realizado</a>
-      </article>
-
-      <article class="card">
-        <div class="ico" aria-hidden="true">📦</div>
-        <h2>Cobertura de SKUs</h2>
-        <p>Mostra quantos SKUs diferentes cada cliente comprou no período. A meta é de 3 por cliente.</p>
-        <ul>
-          <li>Filtro por vendedor e por faixa de mix (3 ou mais, 2 ou 1 SKU)</li>
-          <li>Produtos que cada cliente já compra</li>
-          <li>Envio pelo WhatsApp e Excel dos clientes com 1 e 2 SKUs</li>
-        </ul>
-        <a class="open" href="#sku">Abrir Cobertura de SKUs</a>
       </article>
 
       <article class="card">
@@ -223,7 +210,6 @@ body[data-view="panel"] .frames{display:block}
   // Para trocar o endereço de um painel, altere só a url aqui.
   var PANELS = {
     meta:   { title:'Meta x Realizado',        url:'https://comercialvarejo.github.io/Painel-Meta-Realizado/' },
-    sku:    { title:'Cobertura de SKUs',       url:'https://comercialvarejo.github.io/PainelSKU/', fresh:true },
     precos: { title:'Inteligência de Preços',  url:'https://comercialvarejo.github.io/PainelPrecoMedio/' },
     propostas: { title:'Indicadores de Propostas', url:'https://comercialvarejo.github.io/Indicadores-Proposta/', fresh:true }
   };
