@@ -75,7 +75,7 @@ body[data-view="panel"] .intro{display:none}
 /* Tela inicial */
 .home{margin-top:-64px;padding:0 20px 48px;flex:1}
 body[data-view="panel"] .home{display:none}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .card{
   display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);
   border-radius:18px;padding:22px 20px 20px;box-shadow:var(--shadow);
@@ -141,6 +141,7 @@ body[data-view="panel"] .frames{display:block}
       <a class="tab" href="#meta" data-key="meta">🎯 Meta x Realizado</a>
       <a class="tab" href="#precos" data-key="precos">💲 Inteligência de Preços</a>
       <a class="tab" href="#propostas" data-key="propostas">📝 Indicadores Propostas</a>
+      <a class="tab" href="#frete" data-key="frete">🚚 Ociosidade/Frete</a>
     </nav>
   </div>
   <div class="wrap intro">
@@ -191,6 +192,18 @@ body[data-view="panel"] .frames{display:block}
         <a class="open" href="#propostas">Abrir Indicadores de Propostas</a>
       </article>
 
+      <article class="card">
+        <div class="ico" aria-hidden="true">🚚</div>
+        <h2>Ociosidade/Frete</h2>
+        <p>Simula quanto custa rodar um veículo abaixo do peso mínimo e quanto de desconto por kg dá para conceder numa venda extra para fechar a carga.</p>
+        <ul>
+          <li>Cidade de destino, perfil do veículo e tipo de operação</li>
+          <li>Comparativo entre perfis para a mesma cidade e peso</li>
+          <li>Copia o resumo e guarda o histórico de simulações</li>
+        </ul>
+        <a class="open" href="#frete">Abrir Ociosidade/Frete</a>
+      </article>
+
     </section>
 
     <div class="how">
@@ -211,7 +224,8 @@ body[data-view="panel"] .frames{display:block}
   var PANELS = {
     meta:   { title:'Meta x Realizado',        url:'https://comercialvarejo.github.io/Painel-Meta-Realizado/' },
     precos: { title:'Inteligência de Preços',  url:'https://comercialvarejo.github.io/PainelPrecoMedio/' },
-    propostas: { title:'Indicadores de Propostas', url:'https://comercialvarejo.github.io/Indicadores-Proposta/', fresh:true }
+    propostas: { title:'Indicadores de Propostas', url:'https://comercialvarejo.github.io/Indicadores-Proposta/', fresh:true },
+    frete:  { title:'Ociosidade/Frete',        url:'./ociosidade-frete.html', fresh:true }
   };
 
   var body = document.body;
